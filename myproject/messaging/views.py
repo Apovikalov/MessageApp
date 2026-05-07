@@ -1,3 +1,4 @@
+from django.views.generic import CreateView, DeleteView, DetailView, ListView, UpdateView
 from django.shortcuts import render
 
-# Create your views here.
+from myproject.messaging.models import Client, Message, Sending

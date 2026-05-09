@@ -1,7 +1,7 @@
 from django.views.generic import CreateView, DeleteView, DetailView, ListView, UpdateView
 from django.shortcuts import render
 
-from messaging.models import Client, Message, Sending
+from messaging.models import Client, Message, Sending, SendAttempt
 
 class MessagingListView(ListView):
     model = Sending
@@ -9,4 +9,4 @@ class MessagingListView(ListView):
     context_object_name = "messages"
 
     def get_queryset(self):
-        return Sending.objects.filter(is_published=True)
+        return Sending.objects.filter()

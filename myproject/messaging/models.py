@@ -49,3 +49,15 @@ class Sending(models.Model):
         verbose_name = 'Рассылка'
         verbose_name_plural = 'Рассылки'
         ordering = ['first_send']
+
+class SendAttempt(models.Model):
+
+    SUCCESS = 'success'
+    FAIL = 'fail'
+
+    STATUS_CHOICES = [(SUCCESS, 'Успешно'), (FAIL, 'Не успешно')]
+
+    attempt_datetime = models.DateTimeField(verbose_name='Дата и время попытки')
+    status = models.CharField(max_length=10, choices=STATUS_CHOICES, verbose_name='Статус')
+    response = models.TextField(verbose_name='Ответ почтового сервера')
+    sending = models.ForeignKey(Sending, on_delete=models.CASCADE, related_name='send_attempts')

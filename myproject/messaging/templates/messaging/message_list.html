@@ -6,6 +6,28 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
 </head>
 <body>
-
+<div class="container mt-5">
+    <div class="row">
+    </div>
+    <div class="row text-center">
+        <table border = "0" >
+        {% for messaging_item in object_list %}
+        <div class="col-3 row-gap-3">
+            <tr bgcolor="cyan"><td colspan="2" height="90">
+                <p align="center"> <b>{{ messaging_item.message }}</b> <br>
+                    Статус: {{ messaging_item.status }}<br>
+                    Первая отправка: {{ messaging_item.first_send }} <br>
+                    Последняя отправка: {{ messaging_item.last_send }}
+            </p></td></tr>
+            <tr><td colspan="2" height="90">
+            <a href="{{ messaging_item.id }}" class="btn btn-primary">ПРОСМОТРЕТЬ</a>
+            </td></tr>
+        </div>
+        {% empty %}
+        <p>Нет блогов. <a href="{% url 'messaging:message_create' %}">Создать новый блог</a>.</p>
+        {% endfor %}
+        </table>
+    </div>
+</div>
 </body>
 </html>

@@ -4,12 +4,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="abd20b40-adb9-497b-ae00-bd2123f35e15" name="Changes" comment="Модели «Получатель рассылки» и «Сообщение»">
-      <change afterPath="$PROJECT_DIR$/myproject/messaging/templates/messaging/message_list.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/myproject/messaging/urls.py" afterDir="false" />
+    <list default="true" id="abd20b40-adb9-497b-ae00-bd2123f35e15" name="Changes" comment="Модель «Рассылка»">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/myproject/config/settings.py" beforeDir="false" afterPath="$PROJECT_DIR$/myproject/config/settings.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/myproject/messaging/models.py" beforeDir="false" afterPath="$PROJECT_DIR$/myproject/messaging/models.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/myproject/messaging/templates/messaging/message_list.html" beforeDir="false" afterPath="$PROJECT_DIR$/myproject/messaging/templates/messaging/message_list.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/myproject/messaging/urls.py" beforeDir="false" afterPath="$PROJECT_DIR$/myproject/messaging/urls.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/myproject/messaging/views.py" beforeDir="false" afterPath="$PROJECT_DIR$/myproject/messaging/views.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -41,19 +39,20 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "DefaultHtmlFileTemplate": "HTML File",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "git-widget-placeholder": "feature__course__project",
-    "last_opened_file_path": "C:/MessageApp"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;DefaultHtmlFileTemplate&quot;: &quot;HTML File&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;feature__course__project&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/MessageApp/screenshots&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\MessageApp\screenshots" />
       <recent name="C:\MessageApp" />
     </key>
   </component>
@@ -96,7 +95,15 @@
       <option name="project" value="LOCAL" />
       <updated>1778080492162</updated>
     </task>
-    <option name="localTasksCounter" value="4" />
+    <task id="LOCAL-00004" summary="Модель «Рассылка»">
+      <option name="closed" value="true" />
+      <created>1778165291685</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1778165291716</updated>
+    </task>
+    <option name="localTasksCounter" value="5" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
@@ -126,6 +133,7 @@
     <MESSAGE value="Base of the project" />
     <MESSAGE value="Создание приложения" />
     <MESSAGE value="Модели «Получатель рассылки» и «Сообщение»" />
-    <option name="LAST_COMMIT_MESSAGE" value="Модели «Получатель рассылки» и «Сообщение»" />
+    <MESSAGE value="Модель «Рассылка»" />
+    <option name="LAST_COMMIT_MESSAGE" value="Модель «Рассылка»" />
   </component>
 </project>

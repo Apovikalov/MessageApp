@@ -1,0 +1,10 @@
+{% extends 'messaging/base.html' %}
+
+{% block title %} Главная страница {% endblock %}
+
+{% block content %}
+<h1> Общие данные </h1>
+<p>Всего рассылок: {{ send_count|length }}</p>
+<p>Количество запущенных рассылок: {{ send_count_sent|length }}</p>
+<p>Количество клиентов: {{ client_count|length }}</p>
+{% endblock %}

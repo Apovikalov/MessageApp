@@ -4,10 +4,30 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="abd20b40-adb9-497b-ae00-bd2123f35e15" name="Changes" comment="flake8">
-      <change afterPath="$PROJECT_DIR$/groups.json" afterDir="false" />
+    <list default="true" id="abd20b40-adb9-497b-ae00-bd2123f35e15" name="Changes" comment="settings">
+      <change afterPath="$PROJECT_DIR$/myproject/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/myproject/messaging/forms.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/myproject/messaging/migrations/0002_messaging_messagingattempt_recipientmessaging_and_more.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/myproject/messaging/migrations/0003_message_owner_message_subject_messaging_message_and_more.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/myproject/messaging/services.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/myproject/users/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/myproject/users/admin.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/myproject/users/apps.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/myproject/users/forms.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/myproject/users/migrations/0001_initial.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/myproject/users/migrations/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/myproject/users/models.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/myproject/users/services.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/myproject/users/tests.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/myproject/users/urls.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/myproject/users/views.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/myproject/config/settings.py" beforeDir="false" afterPath="$PROJECT_DIR$/myproject/config/settings.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/myproject/config/urls.py" beforeDir="false" afterPath="$PROJECT_DIR$/myproject/config/urls.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/myproject/messaging/admin.py" beforeDir="false" afterPath="$PROJECT_DIR$/myproject/messaging/admin.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/myproject/messaging/models.py" beforeDir="false" afterPath="$PROJECT_DIR$/myproject/messaging/models.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/myproject/messaging/urls.py" beforeDir="false" afterPath="$PROJECT_DIR$/myproject/messaging/urls.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/myproject/messaging/views.py" beforeDir="false" afterPath="$PROJECT_DIR$/myproject/messaging/views.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -17,8 +37,8 @@
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
-        <option value="Python Script" />
         <option value="HTML File" />
+        <option value="Python Script" />
       </list>
     </option>
   </component>
@@ -67,6 +87,9 @@
     <key name="CopyFile.RECENT_KEYS">
       <recent name="C:\MessageApp" />
       <recent name="C:\MessageApp\screenshots" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\MessageApp\myproject" />
     </key>
   </component>
   <component name="SharedIndexes">
@@ -156,7 +179,15 @@
       <option name="project" value="LOCAL" />
       <updated>1780993603837</updated>
     </task>
-    <option name="localTasksCounter" value="10" />
+    <task id="LOCAL-00010" summary="settings">
+      <option name="closed" value="true" />
+      <created>1781021504155</created>
+      <option name="number" value="00010" />
+      <option name="presentableId" value="LOCAL-00010" />
+      <option name="project" value="LOCAL" />
+      <updated>1781021504155</updated>
+    </task>
+    <option name="localTasksCounter" value="11" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
@@ -192,6 +223,7 @@
     <MESSAGE value="Модель «Попытка рассылки»" />
     <MESSAGE value="Шаблоны base и home" />
     <MESSAGE value="flake8" />
-    <option name="LAST_COMMIT_MESSAGE" value="flake8" />
+    <MESSAGE value="settings" />
+    <option name="LAST_COMMIT_MESSAGE" value="settings" />
   </component>
 </project>

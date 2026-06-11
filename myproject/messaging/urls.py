@@ -1,16 +1,78 @@
-# messaging\urls.py
 from django.urls import path
-from .apps import MessagingConfig
-from .views import MessagingListView, HomeView
-# , BlogCreateView, BlogDetailView, BlogUpdateView, BlogDeleteView
+from django.views.decorators.cache import cache_page
+
+
+
+from messaging.apps import MessagingConfig
+from messaging.services import block_messaging, run_messaging
+from messaging.views import (
+    IndexView,
+    MessagingAttemptListView,
+    MessagingCreateView,
+    MessagingDeleteView,
+    MessagingDetailView,
+    MessagingListView,
+    MessagingUpdateView,
+    MessageCreateView,
+    MessageDeleteView,
+    MessageDetailView,
+    MessageListView,
+    MessageUpdateView,
+    RecipientMessagingCreateView,
+    RecipientMessagingDeleteView,
+    RecipientMessagingDetailView,
+    RecipientMessagingListView,
+    RecipientMessagingUpdateView,
+)
 
 app_name = MessagingConfig.name
 
 urlpatterns = [
-    path("home/", HomeView.as_view(), name="home"),
-    path("messaging/", MessagingListView.as_view(), name="message_list"),
-    # path("create/", BlogCreateView.as_view(), name="post_create"),
-    # path("blog/<int:pk>/", BlogDetailView.as_view(), name="post_detail"),
-    # path("blog/edit/<int:pk>/", BlogUpdateView.as_view(), name="post_edit"),
-    # path("blog/delete/<int:pk>/", BlogDeleteView.as_view(), name="post_delete"),
+    path("", IndexView.as_view(), name="index"),
+    path("messaging/", cache_page(1)(MessagingListView.as_view()), name="messaging_list"),
+    path(
+        "messaging/<int:pk>/detail/",
+        cache_page(60)(MessagingDetailView.as_view()),
+        name="messaging_detail",
+    ),
+    path("messaging/new/", MessagingCreateView.as_view(), name="messaging_create"),
+    path("messaging/<int:pk>/edit/", MessagingUpdateView.as_view(), name="messaging_update"),
+    path("messaging/<int:pk>/delete/", MessagingDeleteView.as_view(), name="messaging_delete"),
+    path("messaging/<int:pk>/run_messaging/", run_messaging, name="run_messaging"),
+    path("block_messaging/<int:pk>", block_messaging, name="block_messaging"),
+    path(
+        "recipientmessaging/",
+        cache_page(1)(RecipientMessagingListView.as_view()),
+        name="recipientmessaging_list",
+    ),
+    path(
+        "recipientmessaging/<int:pk>/detail/",
+        cache_page(60)(RecipientMessagingDetailView.as_view()),
+        name="recipientmessaging_detail",
+    ),
+    path(
+        "recipientmessaging/new/",
+        RecipientMessagingCreateView.as_view(),
+        name="recipientmessaging_create",
+    ),
+    path(
+        "recipientmessaging/<int:pk>/edit/",
+        RecipientMessagingUpdateView.as_view(),
+        name="recipientmessaging_update",
+    ),
+    path(
+        "recipientmessaging/<int:pk>/delete/",
+        RecipientMessagingDeleteView.as_view(),
+        name="recipientmessaging_delete",
+    ),
+    path("message/", cache_page(60)(MessageListView.as_view()), name="message_list"),
+    path(
+        "message/<int:pk>/detail/",
+        cache_page(60)(MessageDetailView.as_view()),
+        name="message_detail",
+    ),
+    path("message/new/", MessageCreateView.as_view(), name="message_create"),
+    path("message/<int:pk>/edit/", MessageUpdateView.as_view(), name="message_update"),
+    path("message/<int:pk>/delete/", MessageDeleteView.as_view(), name="message_delete"),
+    path("attempt/", cache_page(60)(MessagingAttemptListView.as_view()), name="attempt"),
 ]

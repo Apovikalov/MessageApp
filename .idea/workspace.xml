@@ -4,30 +4,34 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="abd20b40-adb9-497b-ae00-bd2123f35e15" name="Changes" comment="settings">
-      <change afterPath="$PROJECT_DIR$/myproject/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/myproject/messaging/forms.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/myproject/messaging/migrations/0002_messaging_messagingattempt_recipientmessaging_and_more.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/myproject/messaging/migrations/0003_message_owner_message_subject_messaging_message_and_more.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/myproject/messaging/services.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/myproject/users/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/myproject/users/admin.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/myproject/users/apps.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/myproject/users/forms.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/myproject/users/migrations/0001_initial.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/myproject/users/migrations/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/myproject/users/models.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/myproject/users/services.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/myproject/users/tests.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/myproject/users/urls.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/myproject/users/views.py" afterDir="false" />
+    <list default="true" id="abd20b40-adb9-497b-ae00-bd2123f35e15" name="Changes" comment="migrations">
+      <change afterPath="$PROJECT_DIR$/myproject/messaging/management/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/myproject/messaging/management/commands/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/myproject/messaging/management/commands/send_mailings.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/myproject/messaging/templates/messaging/includes/carousel_menu.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/myproject/messaging/templates/messaging/includes/main_menu.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/myproject/messaging/templates/messaging/index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/myproject/messaging/templatetags/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/myproject/messaging/templatetags/my_tags.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/myproject/users/management/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/myproject/users/management/commands/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/myproject/users/management/commands/create_manager.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/myproject/users/management/commands/create_user.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/myproject/users/management/commands/csu.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/myproject/users/templates/registration/login.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/myproject/users/templates/users/email_confirmation.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/myproject/users/templates/users/password_recovery.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/myproject/users/templates/users/reset_password.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/myproject/users/templates/users/user_confirm_delete.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/myproject/users/templates/users/user_detail.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/myproject/users/templates/users/user_form.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/myproject/users/templates/users/user_list.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/myproject/users/templatetags/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/myproject/users/templatetags/users_tags.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/myproject/config/settings.py" beforeDir="false" afterPath="$PROJECT_DIR$/myproject/config/settings.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/myproject/config/urls.py" beforeDir="false" afterPath="$PROJECT_DIR$/myproject/config/urls.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/myproject/messaging/admin.py" beforeDir="false" afterPath="$PROJECT_DIR$/myproject/messaging/admin.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/myproject/messaging/models.py" beforeDir="false" afterPath="$PROJECT_DIR$/myproject/messaging/models.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/myproject/messaging/urls.py" beforeDir="false" afterPath="$PROJECT_DIR$/myproject/messaging/urls.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/myproject/messaging/views.py" beforeDir="false" afterPath="$PROJECT_DIR$/myproject/messaging/views.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/myproject/messaging/templates/messaging/base.html" beforeDir="false" afterPath="$PROJECT_DIR$/myproject/messaging/templates/messaging/base.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/myproject/messaging/templates/messaging/home.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/myproject/messaging/templates/messaging/message_list.html" beforeDir="false" afterPath="$PROJECT_DIR$/myproject/messaging/templates/messaging/message_list.html" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -37,8 +41,8 @@
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
-        <option value="HTML File" />
         <option value="Python Script" />
+        <option value="HTML File" />
       </list>
     </option>
   </component>
@@ -70,23 +74,26 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;DefaultHtmlFileTemplate&quot;: &quot;HTML File&quot;,
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;Python.tests.executor&quot;: &quot;Run&quot;,
-    &quot;Python.views.executor&quot;: &quot;Run&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;#1 on feature__course__project__1&quot;,
-    &quot;last_opened_file_path&quot;: &quot;C:/MessageApp&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "DefaultHtmlFileTemplate": "HTML File",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.tests.executor": "Run",
+    "Python.views.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "#1 on feature__course__project__1",
+    "last_opened_file_path": "C:/MessageApp/myproject/users/templatetags"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
-      <recent name="C:\MessageApp" />
-      <recent name="C:\MessageApp\screenshots" />
+      <recent name="C:\MessageApp\myproject\users\templatetags" />
+      <recent name="C:\MessageApp\myproject\users" />
+      <recent name="C:\MessageApp\myproject\messaging\management\commands" />
+      <recent name="C:\MessageApp\myproject\messaging\management" />
+      <recent name="C:\MessageApp\myproject\messaging\templatetags" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
       <recent name="C:\MessageApp\myproject" />
@@ -187,7 +194,15 @@
       <option name="project" value="LOCAL" />
       <updated>1781021504155</updated>
     </task>
-    <option name="localTasksCounter" value="11" />
+    <task id="LOCAL-00011" summary="migrations">
+      <option name="closed" value="true" />
+      <created>1781164128117</created>
+      <option name="number" value="00011" />
+      <option name="presentableId" value="LOCAL-00011" />
+      <option name="project" value="LOCAL" />
+      <updated>1781164128133</updated>
+    </task>
+    <option name="localTasksCounter" value="12" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
@@ -224,6 +239,7 @@
     <MESSAGE value="Шаблоны base и home" />
     <MESSAGE value="flake8" />
     <MESSAGE value="settings" />
-    <option name="LAST_COMMIT_MESSAGE" value="settings" />
+    <MESSAGE value="migrations" />
+    <option name="LAST_COMMIT_MESSAGE" value="migrations" />
   </component>
 </project>

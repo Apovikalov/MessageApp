@@ -4,19 +4,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="abd20b40-adb9-497b-ae00-bd2123f35e15" name="Changes" comment="users">
-      <change afterPath="$PROJECT_DIR$/myproject/messaging/templates/messaging/message_confirm_delete.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/myproject/messaging/templates/messaging/message_detail.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/myproject/messaging/templates/messaging/message_form.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/myproject/messaging/templates/messaging/messaging_confirm_delete.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/myproject/messaging/templates/messaging/messaging_detail.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/myproject/messaging/templates/messaging/messaging_form.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/myproject/messaging/templates/messaging/messaging_list.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/myproject/messaging/templates/messaging/messagingattempt_list.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/myproject/messaging/templates/messaging/recipientmessaging_confirm_delete.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/myproject/messaging/templates/messaging/recipientmessaging_detail.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/myproject/messaging/templates/messaging/recipientmessaging_form.html" afterDir="false" />
+    <list default="true" id="abd20b40-adb9-497b-ae00-bd2123f35e15" name="Changes" comment="message templates">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/myproject/messaging/urls.py" beforeDir="false" afterPath="$PROJECT_DIR$/myproject/messaging/urls.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/myproject/users/urls.py" beforeDir="false" afterPath="$PROJECT_DIR$/myproject/users/urls.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -195,7 +186,15 @@
       <option name="project" value="LOCAL" />
       <updated>1781270409046</updated>
     </task>
-    <option name="localTasksCounter" value="13" />
+    <task id="LOCAL-00013" summary="message templates">
+      <option name="closed" value="true" />
+      <created>1781356585284</created>
+      <option name="number" value="00013" />
+      <option name="presentableId" value="LOCAL-00013" />
+      <option name="project" value="LOCAL" />
+      <updated>1781356585284</updated>
+    </task>
+    <option name="localTasksCounter" value="14" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
@@ -234,6 +233,7 @@
     <MESSAGE value="settings" />
     <MESSAGE value="migrations" />
     <MESSAGE value="users" />
-    <option name="LAST_COMMIT_MESSAGE" value="users" />
+    <MESSAGE value="message templates" />
+    <option name="LAST_COMMIT_MESSAGE" value="message templates" />
   </component>
 </project>

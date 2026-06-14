@@ -21,10 +21,10 @@ urlpatterns = [
     path("login/", UserLoginView.as_view(), name="login"),
     path("logout/", LogoutView.as_view(), name="logout"),
     path("register/", UserCreateView.as_view(), name="register"),
-    path("users/", UserListView.as_view(), name="users"),
-    path("detail/<int:pk>/", UserDetailView.as_view(), name="detail"),
+    path("users/", UserListView.as_view(), name="user_list"),
+    path("detail/<int:pk>/", UserDetailView.as_view(), name="user_detail"),
     path("update/<int:pk>/", UserUpdateView.as_view(), name="update"),
-    path("delete/<int:pk>/", UserDeleteView.as_view(), name="delete"),
+    path("delete/<int:pk>/", UserDeleteView.as_view(), name="user_confirm_delete"),
     path("email-confirm/<str:token>/", email_verification, name="email-confirm"),
     path(
         "email-confirmation/",

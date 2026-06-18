@@ -4,11 +4,14 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="abd20b40-adb9-497b-ae00-bd2123f35e15" name="Changes" comment="Модель «Рассылка»">
+    <list default="true" id="abd20b40-adb9-497b-ae00-bd2123f35e15" name="Changes" comment="message templates">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/myproject/messaging/templates/messaging/message_list.html" beforeDir="false" afterPath="$PROJECT_DIR$/myproject/messaging/templates/messaging/message_list.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/myproject/messaging/urls.py" beforeDir="false" afterPath="$PROJECT_DIR$/myproject/messaging/urls.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/myproject/config/settings.py" beforeDir="false" afterPath="$PROJECT_DIR$/myproject/config/settings.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/myproject/messaging/models.py" beforeDir="false" afterPath="$PROJECT_DIR$/myproject/messaging/models.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/myproject/messaging/services.py" beforeDir="false" afterPath="$PROJECT_DIR$/myproject/messaging/services.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/myproject/messaging/templates/messaging/messaging_list.html" beforeDir="false" afterPath="$PROJECT_DIR$/myproject/messaging/templates/messaging/messaging_list.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/myproject/messaging/views.py" beforeDir="false" afterPath="$PROJECT_DIR$/myproject/messaging/views.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/myproject/users/templates/registration/login.html" beforeDir="false" afterPath="$PROJECT_DIR$/myproject/users/templates/registration/login.html" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -18,19 +21,31 @@
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
-        <option value="HTML File" />
         <option value="Python Script" />
+        <option value="HTML File" />
       </list>
     </option>
   </component>
   <component name="Git.Settings">
     <option name="RECENT_BRANCH_BY_REPOSITORY">
       <map>
-        <entry key="$PROJECT_DIR$" value="develop" />
+        <entry key="$PROJECT_DIR$" value="feature_course_project" />
       </map>
     </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;Apovikalov&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/Apovikalov/MessageApp&quot;,
+    &quot;accountId&quot;: &quot;402fa67a-ab23-4f7d-b2e0-3af5646a0dc5&quot;
+  }
+}</component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 6
 }</component>
@@ -39,21 +54,29 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;DefaultHtmlFileTemplate&quot;: &quot;HTML File&quot;,
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;feature__course__project&quot;,
-    &quot;last_opened_file_path&quot;: &quot;C:/MessageApp/screenshots&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "DefaultHtmlFileTemplate": "HTML File",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.tests.executor": "Run",
+    "Python.views.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "#1 on feature__course__project__1",
+    "last_opened_file_path": "C:/MessageApp/myproject/users/templatetags"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
-      <recent name="C:\MessageApp\screenshots" />
-      <recent name="C:\MessageApp" />
+      <recent name="C:\MessageApp\myproject\users\templatetags" />
+      <recent name="C:\MessageApp\myproject\users" />
+      <recent name="C:\MessageApp\myproject\messaging\management\commands" />
+      <recent name="C:\MessageApp\myproject\messaging\management" />
+      <recent name="C:\MessageApp\myproject\messaging\templatetags" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\MessageApp\myproject" />
     </key>
   </component>
   <component name="SharedIndexes">
@@ -103,7 +126,87 @@
       <option name="project" value="LOCAL" />
       <updated>1778165291716</updated>
     </task>
-    <option name="localTasksCounter" value="5" />
+    <task id="LOCAL-00005" summary="First view and URL">
+      <option name="closed" value="true" />
+      <created>1778308835107</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1778308835107</updated>
+    </task>
+    <task id="LOCAL-00006" summary="Migrate">
+      <option name="closed" value="true" />
+      <created>1778309650568</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1778309650568</updated>
+    </task>
+    <task id="LOCAL-00007" summary="Модель «Попытка рассылки»">
+      <option name="closed" value="true" />
+      <created>1778332391885</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1778332391885</updated>
+    </task>
+    <task id="LOCAL-00008" summary="Шаблоны base и home">
+      <option name="closed" value="true" />
+      <created>1778424962424</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1778424962424</updated>
+    </task>
+    <task id="LOCAL-00009" summary="flake8">
+      <option name="closed" value="true" />
+      <created>1780993603836</created>
+      <option name="number" value="00009" />
+      <option name="presentableId" value="LOCAL-00009" />
+      <option name="project" value="LOCAL" />
+      <updated>1780993603837</updated>
+    </task>
+    <task id="LOCAL-00010" summary="settings">
+      <option name="closed" value="true" />
+      <created>1781021504155</created>
+      <option name="number" value="00010" />
+      <option name="presentableId" value="LOCAL-00010" />
+      <option name="project" value="LOCAL" />
+      <updated>1781021504155</updated>
+    </task>
+    <task id="LOCAL-00011" summary="migrations">
+      <option name="closed" value="true" />
+      <created>1781164128117</created>
+      <option name="number" value="00011" />
+      <option name="presentableId" value="LOCAL-00011" />
+      <option name="project" value="LOCAL" />
+      <updated>1781164128133</updated>
+    </task>
+    <task id="LOCAL-00012" summary="users">
+      <option name="closed" value="true" />
+      <created>1781270409046</created>
+      <option name="number" value="00012" />
+      <option name="presentableId" value="LOCAL-00012" />
+      <option name="project" value="LOCAL" />
+      <updated>1781270409046</updated>
+    </task>
+    <task id="LOCAL-00013" summary="message templates">
+      <option name="closed" value="true" />
+      <created>1781356585284</created>
+      <option name="number" value="00013" />
+      <option name="presentableId" value="LOCAL-00013" />
+      <option name="project" value="LOCAL" />
+      <updated>1781356585284</updated>
+    </task>
+    <task id="LOCAL-00014" summary="message templates">
+      <option name="closed" value="true" />
+      <created>1781453105921</created>
+      <option name="number" value="00014" />
+      <option name="presentableId" value="LOCAL-00014" />
+      <option name="project" value="LOCAL" />
+      <updated>1781453105937</updated>
+    </task>
+    <option name="localTasksCounter" value="15" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
@@ -134,6 +237,15 @@
     <MESSAGE value="Создание приложения" />
     <MESSAGE value="Модели «Получатель рассылки» и «Сообщение»" />
     <MESSAGE value="Модель «Рассылка»" />
-    <option name="LAST_COMMIT_MESSAGE" value="Модель «Рассылка»" />
+    <MESSAGE value="First view and URL" />
+    <MESSAGE value="Migrate" />
+    <MESSAGE value="Модель «Попытка рассылки»" />
+    <MESSAGE value="Шаблоны base и home" />
+    <MESSAGE value="flake8" />
+    <MESSAGE value="settings" />
+    <MESSAGE value="migrations" />
+    <MESSAGE value="users" />
+    <MESSAGE value="message templates" />
+    <option name="LAST_COMMIT_MESSAGE" value="message templates" />
   </component>
 </project>

@@ -23,20 +23,22 @@ def run_messaging(request, pk):
                 recipient_list=[recipient.email],
                 fail_silently=False,
             )
-            MessagingAttempt.objects.create(
-                date_attempt=timezone.now(),
+            attempts = MessagingAttempt.objects.bulk_create([
+                MessagingAttempt(date_attempt=timezone.now(),
                 status=MessagingAttempt.STATUS_OK,
                 server_response="Email отправлен",
-                messaging=messaging,
-            )
+                messaging=messaging),
+            ])
         except Exception as e:
             print(f"Ошибка при отправке письма для {recipient.email}: {str(e)}")
-            MessagingAttempt.objects.create(
-                date_attempt=timezone.now(),
+            attempts = MessagingAttempt.objects.bulk_create([
+                MessagingAttempt(date_attempt=timezone.now(),
                 status=MessagingAttempt.STATUS_NOK,
                 server_response=str(e),
-                messaging=messaging,
-            )
+                messaging=messaging),
+            ])
+        for attempt in attempts:
+            print(attempt.server_response)
     if messaging.end_sending and messaging.end_sending <= timezone.now():
         # Если время рассылки закончилось, обновляем статус на "завершено"
         messaging.status = Messaging.COMPLETED

@@ -85,7 +85,7 @@ class MessagingDeleteView(LoginRequiredMixin, DeleteView):
         return self.object
 
 
-class RecipientMessagingListView(ListView):
+class RecipientMessagingListView(LoginRequiredMixin, ListView):
     model = RecipientMessaging
 
     def get_context_data(self, **kwargs):
@@ -152,7 +152,7 @@ class RecipientMessagingDeleteView(LoginRequiredMixin, DeleteView):
         return self.object
 
 
-class MessageListView(ListView):
+class MessageListView(LoginRequiredMixin, ListView):
     model = Message
 
     def get_queryset(self, *args, **kwargs):

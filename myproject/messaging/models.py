@@ -1,3 +1,6 @@
+from datetime import datetime
+
+from django.core.exceptions import ValidationError
 from django.db import models
 
 from users.models import User
@@ -73,6 +76,13 @@ class Messaging(models.Model):
 
     def __str__(self):
         return f"Рассылка {self.id}"
+
+    def clean(self):
+        if self.first_sending < datetime.now():
+            raise ValidationError('Время начала не может быть в прошлом')
+        if self.first_sending > self.end_sending:
+            raise ValidationError('Время начала должно быть раньше времени окончания')
+        return super().clean()
 
     class Meta:
         verbose_name = "Рассылка"
